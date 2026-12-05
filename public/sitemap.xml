@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://yan-khaki-two.vercel.app/</loc>
-  </url>
+  <url><loc>https://yan-khaki-two.vercel.app/</loc></url>
+  <url><loc>https://yan-khaki-two.vercel.app/gestao-financeira-empresarial.html</loc></url>
+  <url><loc>https://yan-khaki-two.vercel.app/fluxo-de-caixa.html</loc></url>
+  <url><loc>https://yan-khaki-two.vercel.app/dre-gerencial.html</loc></url>
+  <url><loc>https://yan-khaki-two.vercel.app/controle-receitas-despesas.html</loc></url>
+  <url><loc>https://yan-khaki-two.vercel.app/planejamento-financeiro.html</loc></url>
+  <url><loc>https://yan-khaki-two.vercel.app/indicadores-financeiros.html</loc></url>
 </urlset>

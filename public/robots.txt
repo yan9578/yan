@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yan-khaki-two.vercel.app/sitemap.xml
